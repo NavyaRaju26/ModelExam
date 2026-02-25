@@ -1,0 +1,107 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #8e9eab, #eef2f3);
+}
+
+/* Header */
+header {
+    background-color: #1e3c72;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #000;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Centered Sections */
+section {
+    width: 65%;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;   /* THIS centers inner content */
+}
+
+/* Section Headings */
+h2 {
+    margin-bottom: 25px;
+    color: #1e3c72;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* Skills List Center */
+/* Skills Section */
+#skills ul {
+    list-style: none;      /* Remove bullets */
+    padding: 0;
+    margin: 0;
+}
+
+#skills li {
+    display: inline-block;   /* Make horizontal */
+    background-color: #1e3c72;
+    color: white;
+    padding: 8px 18px;
+    margin: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+#skills li:hover {
+    background-color: #2a5298;
+    cursor: pointer;
+}
+
+/* Projects Section */
+#projects h3 {
+    margin-top: 20px;
+}
+
+#projects p {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #1e3c72;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}
